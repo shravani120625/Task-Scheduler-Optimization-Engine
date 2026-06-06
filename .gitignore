@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Database
+*.db
+*.db-journal
+
+# Node / React Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Outputs
+outputs/reports/*.csv
+outputs/reports/*.txt
+
+# OS
+.DS_Store
+Thumbs.db

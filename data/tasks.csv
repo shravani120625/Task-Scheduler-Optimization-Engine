@@ -1,0 +1,9 @@
+task_id,duration_h,deadline_h,priority,skill,depends_on
+T1,4,24,3,backend,
+T2,6,32,2,frontend,T1
+T3,2,20,5,qa,T1
+T4,8,40,1,backend,
+T5,3,30,4,qa,T1
+T6,5,48,3,frontend,T2
+T7,4,36,2,backend,
+T8,2,16,5,qa,
